@@ -1,4 +1,4 @@
-machine_learning_examples
+machine_learning_example
 =========================
 
 A collection of machine learning examples and tutorials.
